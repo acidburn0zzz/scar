@@ -22,13 +22,13 @@
   },
   "main": "lib",
   "devDependencies": {
-    "@babel/core": "7.4.4",
+    "@babel/core": "7.29.6",
     "@babel/preset-env": "7.4.4",
     "@babel/register": "7.4.4",
-    "eslint": "5.16.0",
-    "ghu": "0.21.0",
-    "mocha": "6.1.4",
-    "nyc": "14.1.0"
+    "eslint": "10.8.0",
+    "ghu": "0.28.5",
+    "mocha": "6.2.3",
+    "nyc": "18.0.0"
   },
   "engines": {
     "node": ">=10.0.0"
